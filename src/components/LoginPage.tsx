@@ -22,6 +22,7 @@ interface LoginPageProps {
   onForgotPassword: () => void
 }
 
+
 export function LoginPage({ onLogin, onForgotPassword }: LoginPageProps) {
   const [formData, setFormData] = useState({
     email: "",
